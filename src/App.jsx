@@ -87,33 +87,29 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen ">
       {/* ══ HERO HEADER ══════════════════════════════════════ */}
-      <header className="relative text-center pt-16 pb-10 px-4 overflow-hidden">
-        {/* Ambient glow */}
-        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <div className="w-96 h-96 rounded-full bg-gold/5 blur-3xl" />
-        </div>
+      <header className="relative  text-center pt-16 pb-10 px-4 overflow-hidden">
+        <div className="image"></div>
 
-        {/* Logo ring */}
-        <div className="relative mx-auto mb-5 w-24 h-24">
-          <img src="/image1.png" alt="" />
-          {/* outer ring */}
-        </div>
+        <div className="relative z-10">
+          {/* Ambient glow */}
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <div className="w-96 rounded-full bg-gold/5 blur-3xl" />
+          </div>
 
-        {/* Name */}
-        <h1 className="font-display text-6xl sm:text-7xl tracking-[6px] uppercase text-gold">
-          Art Suzani Terrace
-        </h1>
-        <p className="mt-1 text-[11px] tracking-[6px] uppercase text-muted">
-          Bar & Terrace
-        </p>
+          {/* Logo */}
+          <div className="relative mx-auto mb-5 w-24 h-24">
+            <img src="/image1.png" alt="" />
+          </div>
 
-        {/* Ornament */}
-        <div className="flex items-center justify-center gap-4 mt-6">
-          <div className="h-px w-20 bg-gradient-to-r from-transparent to-gold/30" />
-          <span className="text-gold/40 text-xs">✦</span>
-          <div className="h-px w-20 bg-gradient-to-l from-transparent to-gold/30" />
+          <h1 className="font-display text-6xl sm:text-7xl tracking-[6px] uppercase text-gold">
+            Art Suzani Terrace
+          </h1>
+
+          <p className="mt-1 text-[11px] tracking-[6px] uppercase text-muted">
+            Bar & Terrace
+          </p>
         </div>
       </header>
 

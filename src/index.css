@@ -10,7 +10,7 @@
   }
 
   body {
-    background-color: #16100a;
+     background-color: #16100a;
     color: #f0e6d0;
     font-family: 'DM Sans', sans-serif;
   }
@@ -54,4 +54,29 @@
 @keyframes slideUp {
   from { opacity: 0; transform: translateY(16px); }
   to   { opacity: 1; transform: translateY(0); }
+}
+
+
+.image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(10,10,10,0.45),
+      rgba(10,10,10,0.65)
+    ),
+    url("/image.png");
+
+  background-size: cover;
+
+  /* rasmni pastroqqa tushiradi */
+  background-position: center 25%;
+
+  background-repeat: no-repeat;
+
+  z-index: -1;
 }
