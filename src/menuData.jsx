@@ -7,33 +7,83 @@ export const categories = [
     items: [
       {
         image: "/image2.png",
-        name: "Espresso",
-        price: "18 000",
+        name: "Espresso: Single,double",
+        price: "20 000, 25 000 ",
       },
       {
         image: "/image3.png",
-        name: "Expresso Machiato",
-        price: "28 000",
+        name: "Espresso Machiato: Single,double",
+        price: "20 000, 30 000 ",
       },
       {
         image: "/image4.png",
-        name: "Cold Brew",
-        price: "32 000",
+        name: "Espresso Romano: Single,double",
+        price: "20 000, 30 000 ",
       },
       {
         image: "/image5.png",
-        name: "Matcha Flat White",
-        price: "35 000",
+        name: "Lungo: Single,double",
+        price: "20 000, 25 000 ",
       },
       {
         image: "/image6.png",
-        name: "Honey Cortado",
+        name: "Ristretto",
         price: "30 000",
       },
       {
         image: "/image7.png",
-        name: "Dalgona",
-        price: "33 000",
+        name: "Americano (ice): Single,double",
+        price: "30 000, 40 000 ",
+      },
+      {
+        image: "/image26.png",
+        name: "Flat White: Single,double",
+        price: "35 000, 45 000 ",
+      },
+      {
+        image: "/image27.png",
+        name: "Latte (ice): Single,double",
+        price: "40 000, 50 000 ",
+      },
+      {
+        image: "/image28.png",
+        name: "Cappuccino (ice): Single,double",
+        price: "40 000, 50 000 ",
+      },
+      {
+        image: "/image29.png",
+        name: "Mocaccino: Single,double",
+        price: "45 000, 55 000 ",
+      },
+      {
+        image: "/image30.png",
+        name: "Raf: Single,double",
+        price: "45 000, 55 000 ",
+      },
+      {
+        image: "/image31.png",
+        name: "Suzani Special: Single,double",
+        price: "35 000, 50 000 ",
+      },
+      {
+        image: "/image32.png",
+        name: "Glace",
+        price: "30 000",
+      },
+      {
+        image: "/image33.png",
+        name: "Bumble Coffee: Single,double",
+        price: "40 000, 45 000 ",
+      },
+      {
+        image: "/image34.png",
+        name: "Cacao: Single,double",
+        price: "25 000, 30 000 ",
+      },
+      {
+        image: "/image35.png",
+        name: "Hot Chocolate: Single,double",
+        price: "30 000, 35 000 ",
       },
     ],
   },
@@ -61,7 +111,7 @@ export const categories = [
       },
       {
         image: "/image11.png",
-        name: "1. karkade raspberry tea teapot, 2. Cup",
+        name: "1. Karkade raspberry tea teapot, 2. Cup",
         price: "60 000 25 000",
       },
       {
